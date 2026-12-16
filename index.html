@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fcf5e1" />
+    <title>School Days · Maple Grove</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 42 43" width="46" height="46" aria-hidden="true">
+          <path
+            fill="#f3a83c"
+            stroke="#382d32"
+            stroke-width="2.5"
+            d="M5 38V19H2L21 6L40 19H37V38H5Z"
+          />
+          <path stroke="#382d32" stroke-width="2.5" d="M21 7V0M14 39V27H28V39M0 39H42" />
+          <circle cx="21" cy="17" r="4" fill="white" stroke="#382d32" stroke-width="2" />
+          <path d="M22 0H35L32 3L35 6H22" fill="#de623e" />
+        </svg>
+        <div>School Days<small>MAPLE GROVE</small></div>
+      </div>
+      <div id="top"></div>
+    </header>
+    <main>
+      <div class="game">
+        <section class="frame">
+          <div class="mini" id="status"></div>
+          <canvas
+            width="1280"
+            height="784"
+            id="map"
+            aria-label="Interactive school. Click a classroom or use the timetable."
+          ></canvas>
+          <div class="hint" id="hint"></div>
+        </section>
+        <div id="controls"></div>
+      </div>
+      <aside id="diary"></aside>
+    </main>
+    <dialog id="modal"></dialog>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="icons.js"></script>
+    <script src="lessons.js"></script>
+    <script src="world.js"></script>
+    <script src="story.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>
